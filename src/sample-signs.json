@@ -1,0 +1,109 @@
+{
+  "samples": [
+    {
+      "id": "penn-quarter-meter-rush-hour",
+      "name": "Penn Quarter - meter + rush hour",
+      "location": "7th St NW, Penn Quarter",
+      "rules": [
+        {
+          "type": "no-standing",
+          "days": "Mon-Fri",
+          "start": "07:00",
+          "end": "09:30",
+          "towAway": true,
+          "holidayExempt": false,
+          "label": "NO STANDING OR PARKING 7:00-9:30 AM MON-FRI"
+        },
+        {
+          "type": "no-standing",
+          "days": "Mon-Fri",
+          "start": "16:00",
+          "end": "18:30",
+          "towAway": true,
+          "holidayExempt": false,
+          "label": "NO STANDING OR PARKING 4:00-6:30 PM MON-FRI"
+        },
+        {
+          "type": "meter",
+          "days": "Mon-Sat",
+          "start": "07:00",
+          "end": "22:00",
+          "maxMinutes": 120,
+          "holidayExempt": true,
+          "label": "2 HR PARKING 7:00 AM-10:00 PM MON-SAT, PAY AT METER"
+        }
+      ]
+    },
+    {
+      "id": "capitol-hill-rpp6-sweeping",
+      "name": "Capitol Hill - RPP Zone 6 + street sweeping",
+      "location": "East Capitol St NE, Capitol Hill",
+      "rules": [
+        {
+          "type": "rpp",
+          "zone": "6",
+          "days": "Mon-Fri",
+          "start": "07:00",
+          "end": "20:30",
+          "maxMinutesWithoutPermit": 120,
+          "holidayExempt": true,
+          "label": "2 HR PARKING 7:00 AM-8:30 PM MON-FRI, ZONE 6 PERMIT HOLDERS EXEMPT"
+        },
+        {
+          "type": "street-sweeping",
+          "days": "Tue",
+          "start": "09:30",
+          "end": "11:30",
+          "towAway": true,
+          "holidayExempt": true,
+          "label": "NO PARKING 9:30-11:30 AM TUESDAY, STREET SWEEPING"
+        },
+        {
+          "type": "street-sweeping",
+          "days": "Thu",
+          "start": "09:30",
+          "end": "11:30",
+          "towAway": true,
+          "holidayExempt": true,
+          "label": "NO PARKING 9:30-11:30 AM THURSDAY, STREET SWEEPING"
+        }
+      ]
+    },
+    {
+      "id": "georgetown-2hr-rpp2",
+      "name": "Georgetown - 2 hour limit + RPP Zone 2",
+      "location": "N St NW, Georgetown",
+      "rules": [
+        {
+          "type": "max-duration",
+          "days": "Mon-Fri",
+          "start": "07:00",
+          "end": "20:30",
+          "maxMinutes": 120,
+          "exemptPermitZone": "2",
+          "holidayExempt": true,
+          "label": "2 HR PARKING 7:00 AM-8:30 PM MON-FRI"
+        },
+        {
+          "type": "rpp",
+          "zone": "2",
+          "days": "Mon-Fri",
+          "start": "07:00",
+          "end": "20:30",
+          "maxMinutesWithoutPermit": 120,
+          "holidayExempt": true,
+          "label": "ZONE 2 PERMIT HOLDERS EXEMPT"
+        },
+        {
+          "type": "no-parking",
+          "days": "daily",
+          "start": "00:00",
+          "end": "07:00",
+          "towAway": false,
+          "holidayExempt": false,
+          "label": "NO PARKING 12:00-7:00 AM"
+        }
+      ]
+    }
+  ]
+}
