@@ -29,3 +29,21 @@ DC ParkLens is being built as a mobile-first web MVP first, so it can be used fr
 ## License
 
 MIT — see [LICENSE](LICENSE).
+## Code
+
+- [`src/rule-engine.js`](src/rule-engine.js) — deterministic DC parking sign rule engine in plain JavaScript, no dependencies. It evaluates structured sign rules (RPP zones, street sweeping, rush-hour no-standing, meter hours, max duration, tow-away, day ranges, holiday exemptions) against a timestamp and driver permit zone, returning `{ verdict: 'green' | 'amber' | 'red', parkableUntil, reasons }`. Works in Node and the browser.
+- [`src/sample-signs.json`](src/sample-signs.json) — three sample DC sign stacks in the rule schema: Penn Quarter meter + rush hour, Capitol Hill RPP Zone 6 + street sweeping, and Georgetown 2-hour + RPP.
+- [`examples/evaluate.js`](examples/evaluate.js) — small Node example that loads a sample sign stack and prints the verdict.
+- [`docs/ROADMAP.md`](docs/ROADMAP.md) — product roadmap, phases 1-6.
+
+Run the example (requires Node.js, no install step):
+
+```sh
+node examples/evaluate.js
+```
+
+Optional arguments: a sample id, a local date-time, and your RPP permit zone — for example:
+
+```sh
+node examples/evaluate.js capitol-hill-rpp6-sweeping 2027-01-05T10:00 6
+```
